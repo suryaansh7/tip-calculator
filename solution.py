@@ -1,25 +1,18 @@
-# TypeError
-# len(123)
+# Subscripting
+print("Hello"[0])
 
-# No TypeError
-len("Hello")
+# String
+print("123" + "345")
 
-# Type Checking
-print(type("abc"))
-print(type(123))
-print(type(3.14))
-print(type(True))
+# Integer = Whole number
+print(123 + 345)
 
-# Type Conversion
-str()
-int()
-float()
-bool()
+# Large Integers
+print(123_456_789)
 
-name_of_the_user = input("Enter your name")
-length_of_name = len(name_of_the_user)
+# Float = Floating Point Number
+print(3.14159)
 
-print(type("Number of letters in your name: "))  # str
-print(type(length_of_name))  # int
-
-print("Number of letters in your name: " + str(length_of_name))
+# Boolean
+print(True)
+print(False)
