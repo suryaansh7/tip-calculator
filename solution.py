@@ -1,18 +1,12 @@
-# Subscripting
-print("Hello"[0])
+print("Welcome to the tip calculator!")
+bill = float(input("What was the total bill? $"))
+tip = int(input("What percentage tip would you like to give? 10 12 15 "))
+people = int(input("How many people to split the bill? "))
+tip_as_percent = tip / 100
+total_tip_amount = bill * tip_as_percent
+total_bill = bill + total_tip_amount
+bill_per_person = total_bill / people
+final_amount = round(bill_per_person, 2)
+print(f"Each person should pay: ${final_amount}")
 
-# String
-print("123" + "345")
 
-# Integer = Whole number
-print(123 + 345)
-
-# Large Integers
-print(123_456_789)
-
-# Float = Floating Point Number
-print(3.14159)
-
-# Boolean
-print(True)
-print(False)
